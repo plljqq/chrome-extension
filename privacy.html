@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - StreamSniffer Turbo</title>
+  <style>
+    body {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      color: #202124;
+      background: #ffffff;
+    }
+    h1 { font-size: 26px; border-bottom: 1px solid #e8eaed; padding-bottom: 12px; }
+    h2 { font-size: 18px; margin-top: 28px; color: #1a73e8; }
+    p, li { font-size: 15px; color: #3c4043; }
+    .meta { font-size: 13px; color: #5f6368; margin-bottom: 24px; }
+    .box {
+      background: #f8f9fa;
+      border-left: 4px solid #1a73e8;
+      padding: 14px 16px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for StreamSniffer Turbo</h1>
+  <div class="meta">Effective Date: December 9, 2026 &nbsp;|&nbsp; Version: 1.0.0</div>
+
+  <div class="box">
+    <strong>Core Principle:</strong> StreamSniffer Turbo processes all media detection, segment downloading, and file merging <strong>100% locally in your browser</strong>. We do not collect, store, transmit, or sell your personal information or browsing history.
+  </div>
+
+  <h2>1. Information We Access Locally</h2>
+  <p>To perform its core media detection and download functions, the extension temporarily inspects the following technical metadata inside your local browser session:</p>
+  <ul>
+    <li><strong>Network Media Metadata:</strong> HTTP response headers (such as <code>Content-Type</code>, <code>Content-Length</code>, and <code>Accept-Ranges</code>) and media stream URLs (<code>.mp4</code>, <code>.webm</code>, <code>.m3u8</code>, <code>.mpd</code>) observed in your active tab.</li>
+    <li><strong>Page Origin &amp; Referer Headers:</strong> Temporarily retained in session storage solely to attach required <code>Referer</code> / <code>Origin</code> headers when downloading segments requested by the user.</li>
+    <li><strong>Page Media Elements:</strong> When you explicitly click "Scan Page", the extension inspects <code>&lt;video&gt;</code> and <code>&lt;source&gt;</code> elements in the active tab.</li>
+  </ul>
+
+  <h2>2. How Data Is Stored and Cleared</h2>
+  <ul>
+    <li>All detected media entries are stored exclusively in <code>chrome.storage.session</code> (in-memory session storage).</li>
+    <li>Data is automatically cleared when you close the browser tab, navigate to a new page, click "Clear", or close the browser.</li>
+    <li>No analytics SDKs, third-party trackers, or remote telemetry servers are integrated into this extension.</li>
+  </ul>
+
+  <h2>3. Data Sharing &amp; Third Parties</h2>
+  <p>We do <strong>not</strong> sell, rent, trade, or transfer any user data to third parties. Network requests initiated during a download go directly from your browser to the media server URL you chose to download.</p>
+
+  <h2>4. User Responsibility &amp; Copyright Compliance</h2>
+  <p>StreamSniffer Turbo is a general-purpose technical utility designed for saving publicly accessible or user-authorized media content for offline viewing. Users are solely responsible for ensuring they have the legal right or permission to download content from any website.</p>
+
+  <h2>5. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy or data practices, please contact us at: <strong>[lorry_2000@126.com]</strong></p>
+</body>
+</html>
